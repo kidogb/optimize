@@ -1,0 +1,8 @@
+/bin/
+__pycache__/
+.venv/
+.DS_Store
+/demo.jsonl
+/improved.jsonl
+/sat.jsonl
+/fresh.jsonl
